@@ -16,24 +16,24 @@ provider "yandex" {
 resource "yandex_compute_disk" "boot-disk-domain" {
   name     = "boot-disk-domain"
   type     = "network-hdd"
-  zone     = "ru-central1-a"
+  zone     = var.domain_zone
   size     = "10"
-  image_id = "fd806c8slu9j1pa87msc"
+  image_id = var.vm_image_id
 }
 
 resource "yandex_compute_disk" "boot-disk-analytics" {
   name     = "boot-disk-analytics"
   type     = "network-hdd"
-  zone     = "ru-central1-d"
+  zone     = var.analytics_zone
   size     = "10"
-  image_id = "fd806c8slu9j1pa87msc"
+  image_id = var.vm_image_id
 }
 
 # ---------- ВМ ----------
 resource "yandex_compute_instance" "vm-domain" {
   name        = "vm-domain"
   platform_id = "standard-v3"
-  zone        = "ru-central1-a"
+  zone        = var.domain_zone
 
   resources {
     cores  = 2
@@ -50,14 +50,14 @@ resource "yandex_compute_instance" "vm-domain" {
   }
 
   metadata = {
-    ssh-keys = "ubuntu:${file("~/.ssh/id_ed25519.pub")}"
+    ssh-keys = "ubuntu:${file(var.ssh_key_path)}"
   }
 }
 
 resource "yandex_compute_instance" "vm-analytics" {
   name        = "vm-analytics"
   platform_id = "standard-v3"
-  zone        = "ru-central1-d"
+  zone        = var.analytics_zone
 
   resources {
     cores  = 2
@@ -74,7 +74,7 @@ resource "yandex_compute_instance" "vm-analytics" {
   }
 
   metadata = {
-    ssh-keys = "ubuntu:${file("~/.ssh/id_ed25519.pub")}"
+    ssh-keys = "ubuntu:${file(var.ssh_key_path)}"
   }
 }
 
@@ -85,14 +85,14 @@ resource "yandex_vpc_network" "network-1" {
 
 resource "yandex_vpc_subnet" "subnet-1" {
   name           = "subnet1"
-  zone           = "ru-central1-a"
+  zone           = var.domain_zone
   network_id     = yandex_vpc_network.network-1.id
   v4_cidr_blocks = ["192.168.10.0/24"]
 }
 
 resource "yandex_vpc_subnet" "subnet-2" {
   name           = "subnet2"
-  zone           = "ru-central1-d"
+  zone           = var.analytics_zone
   network_id     = yandex_vpc_network.network-1.id
   v4_cidr_blocks = ["192.168.20.0/24"]
 }
