@@ -1,0 +1,283 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="IbjcVVuoG4del_3cndTt">
+    <mxGraphModel dx="2731" dy="2727" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Медтех домен" vertex="1">
+          <mxGeometry height="120" width="120" x="80" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Финтех домен" vertex="1">
+          <mxGeometry height="120" width="120" x="80" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="ИИ домен" vertex="1">
+          <mxGeometry height="120" width="120" x="80" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Аналитический домен" vertex="1">
+          <mxGeometry height="120" width="120" x="80" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Клиентский домен" vertex="1">
+          <mxGeometry height="120" width="120" x="80" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Операционный домен" vertex="1">
+          <mxGeometry height="120" width="120" x="80" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Инфраструктура" vertex="1">
+          <mxGeometry height="120" width="120" x="80" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-10" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Q1" vertex="1">
+          <mxGeometry height="80" width="520" x="220" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-11" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Q2" vertex="1">
+          <mxGeometry height="80" width="520" x="760" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-12" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Q3" vertex="1">
+          <mxGeometry height="80" width="520" x="1300" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-13" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontStyle=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Q4" vertex="1">
+          <mxGeometry height="80" width="520" x="1840" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="220" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="760" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1840" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="220" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="760" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1300" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1840" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="220" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="760" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1300" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1840" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="220" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="760" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1300" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1840" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="220" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="760" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1300" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1840" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="220" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="760" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1300" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1840" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="220" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="760" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1300" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="120" width="520" x="1840" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Подготовка инфраструктуры (контейнеризация, CI/CD)" vertex="1">
+          <mxGeometry height="40" width="390" x="230" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Развертывание и настройка IAM" vertex="1">
+          <mxGeometry height="40" width="170" x="1070" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Развертывание и настройка каталога данных" vertex="1">
+          <mxGeometry height="40" width="240" x="620" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Подготовка ETL-пайплайна" vertex="1">
+          <mxGeometry height="40" width="210" x="860" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Настройка мониторинга и алертинга в проде" vertex="1">
+          <mxGeometry height="40" width="195" x="1240" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Аудит текущих процессов, анализ данных, разделение на домены" vertex="1">
+          <mxGeometry height="40" width="270" x="240" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Формирование доменных команд" vertex="1">
+          <mxGeometry height="40" width="170" x="510" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Разработка доменных сервисов" vertex="1">
+          <mxGeometry height="40" width="480" x="680" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Интеграция с ETL-пайплайном" vertex="1">
+          <mxGeometry height="40" width="300" x="1160" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Миграция данных" vertex="1">
+          <mxGeometry height="40" width="250" x="1460" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Тестирование и внедрение" vertex="1">
+          <mxGeometry height="40" width="210" x="1710" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Разработка портала самообслуживания" vertex="1">
+          <mxGeometry height="40" width="480" x="680" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-76" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Интеграция с каталогом данных" vertex="1">
+          <mxGeometry height="40" width="550" x="1160" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="6-by_JUnTtz-ThEqe_kB-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Обучение персонала, эксплуатация" vertex="1">
+          <mxGeometry height="40" width="435" x="1920" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Эксплуатация" vertex="1">
+          <mxGeometry height="40" width="915" x="1435" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;verticalAlign=top;align=left;" value="Настройка инфраструктуры" vertex="1">
+          <mxGeometry height="160" width="1490" x="210" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;verticalAlign=bottom;align=left;" value="Миграция на Data Lakehouse" vertex="1">
+          <mxGeometry height="880" width="550" x="1160" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;verticalAlign=bottom;align=left;" value="Разделение текущей системы на домены" vertex="1">
+          <mxGeometry height="880" width="460" x="210" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;verticalAlign=bottom;align=left;" value="Реализация сервисов доменных витрин и портала самообслуживания" vertex="1">
+          <mxGeometry height="880" width="475" x="680" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;verticalAlign=bottom;align=left;" value="Тестирование, внедрение, эксплуатация" vertex="1">
+          <mxGeometry height="1060" width="657.5" x="1712.5" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Аудит текущих процессов, анализ данных, разделение на домены" vertex="1">
+          <mxGeometry height="40" width="270" x="240" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Формирование доменных команд" vertex="1">
+          <mxGeometry height="40" width="170" x="510" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Тестирование и внедрение" vertex="1">
+          <mxGeometry height="40" width="210" x="1712.5" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Обучение персонала, эксплуатация" vertex="1">
+          <mxGeometry height="40" width="435" x="1920" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Аудит текущих процессов, анализ данных, разделение на домены" vertex="1">
+          <mxGeometry height="40" width="270" x="240" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Формирование доменных команд" vertex="1">
+          <mxGeometry height="40" width="170" x="510" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Разработка доменных сервисов" vertex="1">
+          <mxGeometry height="40" width="480" x="680" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Интеграция с ETL-пайплайном" vertex="1">
+          <mxGeometry height="40" width="300" x="1160" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Миграция данных" vertex="1">
+          <mxGeometry height="40" width="250" x="1460" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Тестирование и внедрение" vertex="1">
+          <mxGeometry height="40" width="210" x="1710" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Обучение персонала, эксплуатация" vertex="1">
+          <mxGeometry height="40" width="435" x="1920" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Аудит текущих процессов, анализ данных, разделение на домены" vertex="1">
+          <mxGeometry height="40" width="270" x="240" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Формирование доменных команд" vertex="1">
+          <mxGeometry height="40" width="170" x="510" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Разработка доменных сервисов" vertex="1">
+          <mxGeometry height="40" width="480" x="680" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Интеграция с ETL-пайплайном" vertex="1">
+          <mxGeometry height="40" width="300" x="1160" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Миграция данных" vertex="1">
+          <mxGeometry height="40" width="250" x="1460" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Тестирование и внедрение" vertex="1">
+          <mxGeometry height="40" width="210" x="1710" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Обучение персонала, эксплуатация" vertex="1">
+          <mxGeometry height="40" width="435" x="1920" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Аудит текущих процессов, анализ данных, разделение на домены" vertex="1">
+          <mxGeometry height="40" width="270" x="240" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Формирование доменных команд" vertex="1">
+          <mxGeometry height="40" width="170" x="510" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Разработка доменных сервисов" vertex="1">
+          <mxGeometry height="40" width="480" x="680" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Интеграция с ETL-пайплайном" vertex="1">
+          <mxGeometry height="40" width="300" x="1160" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Миграция данных" vertex="1">
+          <mxGeometry height="40" width="250" x="1460" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Тестирование и внедрение" vertex="1">
+          <mxGeometry height="40" width="210" x="1710" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Обучение персонала, эксплуатация" vertex="1">
+          <mxGeometry height="40" width="435" x="1920" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Аудит текущих процессов, анализ данных, разделение на домены" vertex="1">
+          <mxGeometry height="40" width="270" x="240" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Формирование доменных команд" vertex="1">
+          <mxGeometry height="40" width="170" x="510" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Разработка доменных сервисов" vertex="1">
+          <mxGeometry height="40" width="480" x="680" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Интеграция с ETL-пайплайном" vertex="1">
+          <mxGeometry height="40" width="300" x="1160" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Миграция данных" vertex="1">
+          <mxGeometry height="40" width="250" x="1460" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Тестирование и внедрение" vertex="1">
+          <mxGeometry height="40" width="210" x="1710" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="PAN_Ai2EfPF0cHPhqJvk-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Обучение персонала, эксплуатация" vertex="1">
+          <mxGeometry height="40" width="435" x="1920" y="820" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
